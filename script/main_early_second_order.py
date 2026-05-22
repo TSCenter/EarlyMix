@@ -62,6 +62,7 @@ if likelihood_type not in ["fixed", "variable", "concat"]:
 
 date_str = datetime.now().strftime("%Y-%d-%m %H:%M:%S")
 
+os.makedirs("outputs", exist_ok=True)
 with open("outputs/{}.log".format(dataset), "a", encoding="utf-8") as f:
     f.write("\n==== {} ====\n".format(date_str))
 
